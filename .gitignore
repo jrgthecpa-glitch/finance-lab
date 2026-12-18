@@ -1,0 +1,12 @@
+# Only the files intended for the exercise belong in version control.
+*
+!/.gitignore
+!/README.md
+!/index.html
+!/style.css
+!/case.js
+!/case-file.svg
+!/mark.svg
+!/Hiring-review.xlsx
+!/tests/
+!/tests/hiring.test.cjs
